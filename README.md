@@ -1,4 +1,4 @@
-# 90s-editor (ٍIts stopped now)
+# 90s-editor (Its stopped now)
 
 <div align="center">
 <img width="1311" height="741" alt="text editor" src="https://github.com/user-attachments/assets/02407bfd-e844-42a7-ac4f-3cb7d9d24190" />
